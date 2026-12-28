@@ -7,8 +7,8 @@
     <application
         android:allowBackup="false"
         android:label="Dark AI"
-        android:theme="@android:style/Theme.Material.NoActionBar"
-        android:usesCleartextTraffic="false">
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.NoActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -22,4 +22,5 @@
         </activity>
 
     </application>
+
 </manifest>
