@@ -21,13 +21,13 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    kotlin {
-        jvmToolchain(17)
-    }
-
     buildTypes {
         release {
             isMinifyEnabled = false
         }
     }
+}
+
+kotlin {
+    jvmToolchain(17)
 }
