@@ -15,5 +15,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "DarkAI"
+rootProject.name = "Dark-AI"
 include(":app")
